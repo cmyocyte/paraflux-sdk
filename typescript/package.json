@@ -1,0 +1,23 @@
+{
+  "name": "@paraflux/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for HYPE^2 Power Perpetual Protocol on HyperEVM",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["power-perp", "hyperliquid", "defi", "derivatives", "squeeth"],
+  "license": "MIT",
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^20.0.0",
+    "vitest": "^2.0.0"
+  }
+}

@@ -1,0 +1,141 @@
+[
+  {
+    "type": "function",
+    "name": "getPosition",
+    "inputs": [
+      {
+        "name": "trader",
+        "type": "address"
+      },
+      {
+        "name": "isLong",
+        "type": "bool"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "notional",
+        "type": "uint256"
+      },
+      {
+        "name": "strikeVariance",
+        "type": "uint256"
+      },
+      {
+        "name": "collateral",
+        "type": "uint256"
+      },
+      {
+        "name": "entryFundingAccum",
+        "type": "int256"
+      },
+      {
+        "name": "side",
+        "type": "uint8"
+      },
+      {
+        "name": "lastInteraction",
+        "type": "uint48"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "hasPosition",
+    "inputs": [
+      {
+        "name": "trader",
+        "type": "address"
+      },
+      {
+        "name": "isLong",
+        "type": "bool"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "getPositionPnL",
+    "inputs": [
+      {
+        "name": "trader",
+        "type": "address"
+      },
+      {
+        "name": "isLong",
+        "type": "bool"
+      },
+      {
+        "name": "currentVariance",
+        "type": "uint256"
+      },
+      {
+        "name": "currentFundingAccum",
+        "type": "int256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pricePnL",
+        "type": "int256"
+      },
+      {
+        "name": "fundingOwed",
+        "type": "int256"
+      },
+      {
+        "name": "netPnL",
+        "type": "int256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "getOpenInterest",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "longOI",
+        "type": "uint256"
+      },
+      {
+        "name": "shortOI",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "cumulativeVarFunding",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "int256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "type": "function",
+    "name": "totalPositions",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  }
+]
